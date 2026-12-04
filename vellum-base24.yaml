@@ -1,0 +1,36 @@
+system: "base24"
+name: "Vellum"
+slug: "vellum"
+author: "OldJobobo"
+variant: "light"
+
+palette:
+  # --- aged cotton vellum & iron-gall neutral ramp ---
+  base00: "#C0B099" # Aged Vellum         - default background
+  base01: "#CEBFA9" # Laid Rag            - lighter background
+  base02: "#A6947C" # Pressed Folio       - selection background
+  base03: "#6B5847" # Faded Gall          - comments / muted
+  base04: "#4F4033" # Bistre Wash         - dark foreground
+  base05: "#2C241D" # Iron-Gall Ink       - default foreground
+  base06: "#1F1914" # Deep Walnut         - light foreground
+  base07: "#14100C" # Lampblack Nib       - brightest foreground
+
+  # --- monochrome sepia & walnut ink accents ---
+  base08: "#4F4035" # Burnt Umber         - red / error
+  base09: "#63503F" # Raw Sienna Wash     - orange / constants
+  base0A: "#685644" # Ochre Stain         - yellow / classes
+  base0B: "#55483C" # Olive Sepia         - green / strings
+  base0C: "#5E5044" # Slate Bistre        - cyan / support
+  base0D: "#4F3F32" # Scriptorium Ink     - blue / accent / functions
+  base0E: "#5B4A3D" # Plum Gall           - magenta / keywords
+  base0F: "#3B3026" # Charred Quill       - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#B1A088" # Sun-Tanned Linen    - darker background
+  base11: "#9E8D76" # Deckle Shadow       - darkest background
+  base12: "#3E3229" # Deep Umber          - bright red
+  base13: "#524335" # Concentrated Ochre  - bright yellow
+  base14: "#44392F" # Dark Olive Gall     - bright green
+  base15: "#4B3F35" # Deep Bistre         - bright cyan
+  base16: "#3A2E24" # Heavy Scriptorium   - bright blue
+  base17: "#483A30" # Dark Plum Gall      - bright magenta

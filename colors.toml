@@ -1,0 +1,74 @@
+# Vellum — Aged Cotton Parchment & Iron-Gall Ink (OldJobobo)
+# Pure monochrome archival light system: warm vellum ground, lifted laid-rag
+# panels, bistre wash secondary tones, and deep iron-gall ink typography.
+# Canonical Omarchy 4.5+ semantic palette; mirrored 1:1 in vellum-base24.yaml.
+mode = "light"
+
+accent = "#4F3F32"
+active_border_color = "#4F3F32"
+active_tab_background = "#CEBFA9"
+cursor = "#2C241D"
+selection = "#A6947C"
+selection_foreground = "#F1E4D2"
+selection_background = "#4D3E31"
+muted = "#6B5847"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgba(4F3F32FF) rgba(6B5847FF) 45deg"
+hyprland_inactive_border = "rgba(6B584766)"
+
+# Aged parchment surface ramp (base00, base01, base10, base11)
+background = "#C0B099"
+bg = "#C0B099"
+lighter_background = "#CEBFA9"
+lighter_bg = "#CEBFA9"
+dark_background = "#B1A088"
+dark_bg = "#B1A088"
+darker_background = "#9E8D76"
+darker_bg = "#9E8D76"
+
+# Iron-gall ink text ramp (base04-base07)
+dark_foreground = "#4F4033"
+dark_fg = "#4F4033"
+foreground = "#2C241D"
+fg = "#2C241D"
+light_foreground = "#1F1914"
+light_fg = "#1F1914"
+bright_foreground = "#14100C"
+bright_fg = "#14100C"
+
+# Monochrome sepia & iron-gall ink semantic roles (base08-base0F)
+red = "#4F4035"
+orange = "#63503F"
+yellow = "#685644"
+green = "#55483C"
+cyan = "#5E5044"
+blue = "#4F3F32"
+magenta = "#5B4A3D"
+brown = "#3B3026"
+
+# Deepened high-contrast ink companions (base12-base17)
+bright_red = "#3E3229"
+bright_yellow = "#524335"
+bright_green = "#44392F"
+bright_cyan = "#4B3F35"
+bright_blue = "#3A2E24"
+bright_magenta = "#483A30"
+
+# Explicit ANSI compatibility mirrors (identical to semantic roles above)
+color0 = "#C0B099"
+color1 = "#4F4035"
+color2 = "#55483C"
+color3 = "#685644"
+color4 = "#4F3F32"
+color5 = "#5B4A3D"
+color6 = "#5E5044"
+color7 = "#2C241D"
+color8 = "#6B5847"
+color9 = "#3E3229"
+color10 = "#44392F"
+color11 = "#524335"
+color12 = "#3A2E24"
+color13 = "#483A30"
+color14 = "#4B3F35"
+color15 = "#14100C"

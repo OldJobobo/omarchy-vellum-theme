@@ -1,0 +1,53 @@
+/** Vellum — Aged Cotton Parchment & Iron-Gall Ink GTK projection */
+@define-color background #c0b099;
+@define-color surface #cebfa9;
+@define-color raised_surface #b1a088;
+@define-color foreground #2c241d;
+@define-color muted_text #6b5847;
+@define-color secondary_text #4f4033;
+@define-color focus #4f3f32;
+@define-color ink_selection #4d3e31;
+@define-color parchment_highlight #f1e4d2;
+@define-color red #4f4035;
+@define-color green #55483c;
+@define-color yellow #685644;
+@define-color blue #4f3f32;
+@define-color magenta #5b4a3d;
+@define-color cyan #5e5044;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @foreground;
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+
+@define-color accent_bg_color @ink_selection;
+@define-color accent_fg_color @parchment_highlight;
+@define-color accent_color @focus;
+
+@define-color destructive_bg_color @red;
+@define-color destructive_fg_color @parchment_highlight;
+@define-color success_bg_color @green;
+@define-color success_fg_color @parchment_highlight;
+@define-color warning_bg_color @yellow;
+@define-color warning_fg_color @parchment_highlight;
+@define-color error_bg_color @red;
+@define-color error_fg_color @parchment_highlight;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @ink_selection;
+@define-color theme_selected_fg_color @parchment_highlight;
+@define-color insensitive_fg_color @muted_text;
+@define-color borders alpha(@foreground, 0.20);
+
+* { border-radius: 5px; }

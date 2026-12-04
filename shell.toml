@@ -1,0 +1,150 @@
+# Vellum — Aged Cotton Parchment & Iron-Gall Ink
+# Omarchy 4.5+ shell surfaces; layout and behavior remain user-owned.
+
+[bar]
+background = "#c0b099"
+background-alpha = 0.94
+text = "#2c241d"
+active = "#4f3f32"
+scale-with-font = true
+size-horizontal = 28
+size-vertical = 30
+
+[hyprland]
+active-border = "#4f3f32 #6b5847 45deg"
+active-border-foreground = "#2c241d"
+
+[controls]
+normal-color = "#2c241d"
+normal-fill-alpha = 0.05
+normal-border = "#6b5847"
+normal-border-width = 1
+normal-border-alpha = 0.55
+
+hover-cursor-color = "#1f1914"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#4f3f32"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.70
+
+focus-color = "#14100c"
+focus-fill-alpha = 0.15
+focus-border = "#4f3f32"
+focus-border-width = 2
+focus-border-alpha = 0.95
+
+selected-color = "#1f1914"
+selected-fill-alpha = 0.22
+selected-border = "#4f3f32"
+selected-border-width = 2
+selected-border-alpha = 1.0
+
+pressed-fill-alpha = 0.26
+selection-fill-alpha = 0.36
+
+[spacing]
+scale = 1.0
+scale-with-font = true
+control-height = 28
+popup-row-height = 30
+panel-gap = 14
+panel-padding = 18
+popup-padding = 14
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 16
+
+[popups]
+background = "#cebfa9"
+background-alpha = 0.96
+text = "#2c241d"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+
+[tooltip]
+background = "#cebfa9"
+background-alpha = 0.98
+text = "#2c241d"
+border = "#4f3f32"
+border-alpha = 0.92
+
+[notifications]
+background = "#cebfa9"
+background-alpha = 0.96
+text = "#2c241d"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+countdown = "#4f3f32"
+
+[launcher]
+background = "#cebfa9"
+background-alpha = 0.96
+text = "#2c241d"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+scrim = "#b1a088"
+scrim-alpha = 0.42
+selected-background = "#4d3e31"
+selected-background-alpha = 0.94
+selected-text = "#f1e4d2"
+selected-border = "#2c241d"
+selected-border-alpha = 0.90
+selected-border-width = 1
+
+[menu]
+background = "#cebfa9"
+background-alpha = 0.96
+text = "#2c241d"
+border = "hyprland.active-border"
+border-alpha = 0.95
+border-width = 2
+scrim = "#b1a088"
+scrim-alpha = 0.42
+selected-background = "#4d3e31"
+selected-background-alpha = 0.94
+selected-text = "#f1e4d2"
+selected-border = "#2c241d"
+selected-border-alpha = 0.90
+selected-border-width = 1
+
+[polkit]
+background = "#cebfa9"
+background-alpha = 0.98
+text = "#2c241d"
+text-error = "#3e3229"
+border = "hyprland.active-border"
+border-error = "#3e3229"
+border-alpha = 0.95
+scrim = "#b1a088"
+scrim-alpha = 0.46
+accent = "#4f3f32"
+
+[lock]
+background = "#cebfa9"
+background-alpha = 0.94
+text = "#2c241d"
+placeholder = "#4f4033"
+text-error = "#3e3229"
+border = "hyprland.active-border"
+border-active = "#2c241d"
+border-error = "#3e3229"
+border-alpha = 0.95
+selection = "#4d3e31"
+selection-alpha = 0.36
+
+[image-picker]
+scrim = "#c0b099"
+scrim-alpha = 0.56
+text = "#2c241d"
+selected-border = "#2c241d"
+selected-border-alpha = 1.0
+unselected-border = "#6b5847"
+unselected-border-alpha = 0.45
